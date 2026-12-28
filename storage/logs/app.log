@@ -1,0 +1,5 @@
+[22-Dec-2026 21:19:22 Europe/Berlin] PDOException: SQLSTATE[HY000] [1049] Unknown database 'cadastro_maquinas' in C:\xampp\htdocs\cadastro-maquinas\src\Database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\cadastro-maquinas\src\Database.php(10): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\xampp\htdocs\cadastro-maquinas\public\api\index.php(40): Database::connect(Array)
+#2 {main}

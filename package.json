@@ -1,0 +1,11 @@
+{
+  "name": "cadastro-maquinas",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Cadastro de máquinas Oriente-se com QR de suporte (XAMPP)",
+  "dependencies": {
+    "qrcode-generator": "1.4.4",
+    "xlsx": "0.18.5"
+  },
+  "scripts": { "vendor": "node tools/copy-vendor.js" }
+}
